@@ -1,0 +1,69 @@
+/* ---------- PALETA COMPARTIDA ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+:root{
+  --primary:#2e7d32;
+  --secondary:#66bb6a;
+  --light:#f1f8e9;
+  --dark-bg:#0f172a;
+  --dark-surface:#1e293b;
+  --text-light:#e8f5e9;
+  --text-dark:#1b5e20;
+  --shadow:8px 8px 16px #d0d9d0,-8px -8px 16px #fff;
+  --shadow-dark:6px 6px 12px #0d1325,-6px -6px 12px #1e325f;
+  --radius:.75rem;
+  --transition:all .3s ease;
+}
+
+body{
+  font-family:'Inter',sans-serif;
+  background:linear-gradient(135deg,var(--light) 0%,#c8e6c9 100%);
+  min-height:100vh;
+  color:var(--text-dark);
+  transition:var(--transition);
+}
+
+/* ---------- SIDEBAR ---------- */
+#sidebar{
+  min-width:250px;
+  max-width:250px;
+  height:100vh;
+  background:var(--primary);
+  color:var(--text-light);
+  box-shadow:4px 0 12px rgba(0,0,0,.08);
+}
+#sidebar .nav-link{
+  color:var(--text-light);
+  padding:.75rem 1rem;
+  border-radius:var(--radius);
+  transition:var(--transition);
+}
+#sidebar .nav-link:hover,
+#sidebar .nav-link.active{
+  background:rgba(255,255,255,.15);
+}
+
+/* ---------- CARDS ---------- */
+.card-icon{
+  width:60px;height:60px;
+  border-radius:var(--radius);
+  display:grid;place-items:center;
+  font-size:1.5rem;
+  background:var(--secondary) !important;
+  color:#fff !important;
+}
+.table-responsive{
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+[data-bs-theme="dark"] .table-responsive{box-shadow:var(--shadow-dark);}
+
+/* ---------- MODO OSCURO ---------- */
+[data-bs-theme="dark"] body{
+  background:linear-gradient(135deg,var(--dark-bg) 0%,var(--dark-surface) 100%);
+  color:var(--text-light);
+}
+[data-bs-theme="dark"] #sidebar{background:#111827;}
+[data-bs-theme="dark"] .card        {background:var(--dark-surface);}
+[data-bs-theme="dark"] .table-light {background:var(--dark-surface);color:var(--text-light);}
+[data-bs-theme="dark"] .table-hover>tbody>tr:hover{--bs-table-accent-bg:rgba(255,255,255,.05);}

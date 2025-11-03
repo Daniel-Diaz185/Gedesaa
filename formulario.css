@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --primary: #2e7d32;
+  --secondary: #66bb6a;
+  --light: #f1f8e9;
+  --dark-bg: #122a0f;
+  --dark-surface: #283b1e;
+  --text-light: #e8f5e9;
+  --text-dark: #1b5e20;
+  --shadow: 8px 8px 16px #d0d9d0, -8px -8px 16px #ffffff;
+  --shadow-dark: 6px 6px 12px #0d1325, -6px -6px 12px #1e325f;
+  --radius: 1rem;
+  --transition: all 0.3s ease;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, var(--light) 0%, #c8e6c9 100%);
+  min-height: 100vh;
+  color: var(--text-dark);
+  transition: var(--transition);
+}
+
+[data-bs-theme="dark"] body {
+  background: linear-gradient(135deg, var(--dark-bg) 0%, var(--dark-surface) 100%);
+  color: var(--text-light);
+}
+
+.hero {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  margin: 2rem 0;
+  transition: var(--transition);
+}
+
+[data-bs-theme="dark"] .hero {
+  background: rgba(30, 41, 59, 0.6);
+  box-shadow: var(--shadow-dark);
+}
+
+.card {
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  overflow: hidden;
+}
+
+[data-bs-theme="dark"] .card {
+  box-shadow: var(--shadow-dark);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.btn-success {
+  background: var(--primary);
+  border: none;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  box-shadow: 4px 4px 10px #b8c4b8, -4px -4px 10px #ffffff;
+  transition: var(--transition);
+}
+
+.btn-success:hover {
+  background: #1b5e20;
+  box-shadow: inset 4px 4px 8px #1b5e20, inset -4px -4px 8px #4caf50;
+}
+
+.navbar-dark {
+  background: linear-gradient(135deg, var(--primary) 0%, #1b5e20 100%) !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.offcanvas {
+  border-radius: var(--radius) 0 0 var(--radius);
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15);
+}
+
+#cartBadge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 50%;
+}
+
+footer {
+  background: linear-gradient(135deg, var(--primary) 0%, #1b5e20 100%);
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.hover-opacity:hover {
+  opacity: 1 !important;
+  transition: opacity 0.3s ease;
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+  }
+
+  main {
+    flex: 1;
+  }
+
+  footer {
+    width: 100%;
+    margin-top: auto; /* empuja el footer al final */
+  }
+  /* opción 1: sobrescribir solo los .fw-bold que están dentro de una tarjeta */
+  .card .fw-bold {
+    color: #2e7d32;        /* verde oscuro */
+    font-weight: 700;
+    transition: color .2s;
+  }
+  .card .fw-bold:hover {
+    color: #1b5e20;        /* verde más oscuro al pasar el mouse */
+  }
+
+  /* opción 2: clase personalizada (más limpia) */
+  .precio {
+    color: #2e7d32;
+    font-weight: 700;
+  }
+
+}

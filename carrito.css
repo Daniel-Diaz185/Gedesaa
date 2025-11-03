@@ -1,0 +1,44 @@
+    :root{
+      --primary:#2e7d32;
+      --secondary:#66bb6a;
+      --light:#f1f8e9;
+      --dark-bg:#0f172a;
+      --dark-gradient:#1e293b;
+    }
+    body{
+      background:linear-gradient(135deg,var(--light) 0%,#c8e6c9 100%);
+      min-height:100vh;
+    }
+    /* ---------- MODO OSCURO ---------- */
+    [data-bs-theme="dark"] body{
+      background:linear-gradient(135deg,var(--dark-bg) 0%,var(--dark-gradient) 100%);
+      color:#e8f5e9;
+    }
+    [data-bs-theme="dark"] .card,
+    [data-bs-theme="dark"] .list-group-item{
+      background-color:#111827;
+      color:#e8f5e9;
+      border-color:#374151;
+    }
+    [data-bs-theme="dark"] .form-control{
+      background-color:#1f2937;
+      color:#e8f5e9;
+      border-color:#374151;
+    }
+    [data-bs-theme="dark"] .btn-primary{
+      background-color:var(--primary);
+      border:none;
+    }
+    [data-bs-theme="dark"] .btn-primary:hover{
+      background-color:#1b5e20;
+    }
+    [data-bs-theme="dark"] .alert-success{
+      background-color:#166534;
+      border-color:#15803d;
+      color:#dcfce7;
+    }
+    [data-bs-theme="dark"] .table-light{
+      background-color:#1f2937;
+      color:#e8f5e9;
+    }
+  
